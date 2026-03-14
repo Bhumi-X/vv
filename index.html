@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRIME AVIRA - Premium</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #0a0a0c; 
+            color: #ffffff;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        h1 { 
+            margin: 10px 0; 
+            font-size: 36px; 
+            color: #ffcc00;
+            text-shadow: 0 0 15px #ffcc00, 0 0 30px #ffcc00;
+        }
+
+        .tagline { margin-bottom: 20px; font-size: 16px; color: #aaa; }
+
+        .timer-circle {
+            width: 100px;
+            height: 100px;
+            border: 3px solid #00d4ff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            font-weight: bold;
+            margin: 15px auto;
+            color: #00d4ff;
+            box-shadow: 0 0 15px #00d4ff;
+        }
+
+        .stats-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 15px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 400px;
+            margin-bottom: 25px;
+            border: 1px solid #444;
+        }
+
+        /* Stats Items with Neon Glow */
+        .stat-item {
+            background: #1a1a1a;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            font-weight: bold;
+            color: #fff;
+            border: 1px solid #333;
+            /* Glowing Effect */
+            box-shadow: 0 0 8px rgba(255, 255, 255, 0.1);
+            text-shadow: 0 0 5px #fff;
+        }
+
+        /* Center the button */
+        .btn-container {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+        }
+
+        .join-btn {
+            background: #00d4ff;
+            color: #000;
+            padding: 18px 45px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 20px;
+            text-transform: uppercase;
+            box-shadow: 0 0 20px #00d4ff, 0 0 40px #00d4ff;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .join-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 50px #00d4ff;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>⚡ PRIME AVIRA ⚡</h1>
+    <p class="tagline">🚀 Cricket Ke Asman Ko Chhoo Lo! 🚀</p>
+    <p>FREE JOINING ENDS IN...</p>
+
+    <div class="timer-circle" id="timer">60</div>
+
+    <div class="stats-box">
+        <div class="stat-item">🏆 52/54 IPL Match Wins ✅</div>
+        <div class="stat-item">🏆 28/30 T20 Match Wins ✅</div>
+        <div class="stat-item">🏆 38/40 ICC Match Wins ✅</div>
+    </div>
+
+    <div class="btn-container">
+        <a href="https://t.me/+i5OKCmuxff1IOWNI" class="join-btn">Join Now For Free</a>
+    </div>
+
+    <script>
+        let count = 60;
+        const timerElement = document.getElementById('timer');
+        setInterval(() => {
+            count--;
+            if (count < 0) count = 60;
+            timerElement.innerHTML = count;
+        }, 1000);
+    </script>
+</body>
+</html>
